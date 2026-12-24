@@ -1,0 +1,9 @@
+/build/
+*.bak
+*.dll
+*.exe
+*.obj
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
